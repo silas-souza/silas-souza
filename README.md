@@ -1,37 +1,76 @@
 # Olá, eu sou o Silas Souza! 👋
 
-### 🐍 Desenvolvedor Fullstack Python em Evolução
+### 💻 Desenvolvedor Full Stack Python
 
-Me chamo Silas Souza e sou desenvolvedor Fullstack Python. Tenho formação em Análise e Desenvolvimento de Sistemas e me especializei em Desenvolvimento Full Stack Python pela EBAC, a Escola Britânica de Artes Criativas e Tecnologia.
+Sou formado em Análise e Desenvolvimento de Sistemas e concluí minha especialização em Desenvolvimento Full Stack Python pela **EBAC – Escola Britânica de Artes Criativas e Tecnologia**.
 
-No meu dia a dia profissional, trabalho principalmente com o desenvolvimento de interfaces web modernas. Tenho experiência na construção de layouts responsivos usando HTML5 semântico e CSS3 avançado – com Flexbox e Grid Layout para criar interfaces que se adaptam perfeitamente a qualquer dispositivo.
+Tenho interesse em desenvolvimento de software, especialmente no ecossistema Python e no desenvolvimento de aplicações web.
+
+Durante minha formação, desenvolvi projetos práticos utilizando tecnologias de back-end e front-end, trabalhando com APIs REST, bancos de dados, autenticação, versionamento de código e deploy de aplicações.
+
+Atualmente, continuo aprimorando minhas habilidades técnicas e buscando minha primeira oportunidade profissional na área de tecnologia.
 
 ---
 
 ### 🛠️ Minha Stack Tecnológica
 
-| Camada | Tecnologias |
-| :--- | :--- |
-| **Backend** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) |
-| **Frontend** | ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) |
-| **Banco de Dados** | ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) |
-| **DevOps/Tools** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) |
+**Back-end**
+- Python
+- Django
+- Django REST Framework
+- APIs REST
+
+**Front-end**
+- HTML5
+- CSS3
+- JavaScript
+- React
+
+**Banco de Dados**
+- PostgreSQL
+- SQLite
+
+**Ferramentas e Tecnologias**
+- Git e GitHub
+- Docker
+- Poetry
+- GitHub Actions
+- PythonAnywhere
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 🚀 Projetos em Destaque
 
+📚 **Bookstore – API de Livraria**
+- Desenvolvimento de uma API REST utilizando Django REST Framework.
+- Gerenciamento de produtos, categorias e pedidos.
+- Autenticação e permissões.
+- Integração com PostgreSQL.
+- Docker e deploy no PythonAnywhere.
 
-<p align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=silas-souza&theme=dracula" />
-</p>
+🐦 **Twitter Clone**
+- Aplicação web inspirada em uma rede social.
+- Backend desenvolvido com Django.
+- Front-end utilizando React.
+- Funcionalidades de autenticação, perfis e interações entre usuários.
 
 ---
 
-### 📫 Vamos nos conectar?
+### 📚 Atualmente estudando
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/silas-rsouza/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:silas.souzameister1@gmail.com)
+- Aprimoramento em Python e lógica de programação.
+- Desenvolvimento de APIs e aplicações web.
+- SQL e modelagem de dados.
+- Novas tecnologias e boas práticas de desenvolvimento.
 
 ---
-*"O código é a poesia do desenvolvedor."*
+
+### 📫 Entre em contato
+
+- 💼 LinkedIn: https://www.linkedin.com/in/silas-rsouza/
+- 📧 E-mail: silas.souzameister1@gmail.com
+- 🐙 GitHub: [github.com/silas-souza](https://github.com/silas-souza)
+
+---
+
+⭐ Obrigado pela visita ao meu perfil!
